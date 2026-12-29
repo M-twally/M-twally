@@ -9,8 +9,7 @@
   Computer Science student at the Faculty of Computers & Artificial Intelligence,
   Cairo University.
   <br/>
-  Passionate about designing and building scalable backend systems,
-  REST APIs, and software solutions.
+  Passionate about building backend systems, REST APIs, and scalable software solutions.
 </p>
 
 <p align="center">
@@ -30,8 +29,9 @@
 - 🎓 Computer Science student at **FCAI - Cairo University**.
 - 💻 Backend developer focused on **Node.js, Express.js, NestJS, and Java**.
 - 🔧 Experienced in building RESTful APIs, authentication systems, payment integrations, and third-party services.
-- 🏗️ Interested in software architecture, design patterns, and scalable backend systems.
-- 🐳 Familiar with Docker, Git, Linux, and API testing.
+- 🏢 Familiar with CRM platforms, including **Bitrix24 and Creatio**.
+- 🧱 Interested in software architecture, design patterns, and scalable backend systems.
+- 🐳 Comfortable working with Docker, Git, Linux, and API testing.
 - 📚 Always learning and exploring new technologies.
 
 ---
@@ -39,26 +39,38 @@
 ## 🛠️ Technical Skills
 
 ### Programming Languages
+
 <p>
   <img src="https://skillicons.dev/icons?i=js,ts,java,cpp" />
 </p>
 
 ### Backend Development
+
 <p>
   <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,spring" />
 </p>
 
 ### Databases
+
 <p>
   <img src="https://skillicons.dev/icons?i=mongodb,mysql,neo4j" />
 </p>
 
+### CRM & Business Platforms
+
+<p>
+  <img src="https://img.shields.io/badge/Bitrix24-2FC7F7?style=flat&logoColor=white" />
+  <img src="https://img.shields.io/badge/Creatio-FF6B35?style=flat&logoColor=white" />
+</p>
+
 ### DevOps & Tools
+
 <p>
   <img src="https://skillicons.dev/icons?i=docker,kubernetes,jenkins,linux,git,github,postman" />
 </p>
 
 ### Other Technologies
+
 <p>
   <img src="https://img.shields.io/badge/GraphQL-E10098?style=flat&logo=graphql&logoColor=white" />
   <img src="https://img.shields.io/badge/JPA-59666C?style=flat" />
