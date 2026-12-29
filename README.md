@@ -58,7 +58,7 @@
 | [**trello**](https://github.com/M-twally/trello) | Task manager API with email-confirmed accounts | Node.js, Express, MongoDB |
 | [**AUVNET Internship Assessment**](https://github.com/M-twally/M-twally--AUVNET-Internship--Assessment) | Store REST API with users, admins, products and email OTP | Node.js, Express, MongoDB |
 
-## 📊 GitHub stats
+<!-- ## 📊 GitHub stats
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=M-twally&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
@@ -67,7 +67,7 @@
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=M-twally&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
-</p>
+</p> -->
 
 ## 🤝 Let's connect
 
